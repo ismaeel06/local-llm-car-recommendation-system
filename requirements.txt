@@ -1,0 +1,29 @@
+# Core dependencies
+streamlit==1.29.0
+pandas==2.1.4
+numpy==1.26.2
+python-dotenv==1.0.0
+
+# LLM Support
+langchain==0.1.0
+llama-cpp-python==0.2.27
+
+# Database
+sqlalchemy==2.0.23
+
+# Optional: Semantic Search
+# faiss-cpu==1.7.4
+# sentence-transformers==2.2.2
+
+# Optional: HuggingFace models
+# transformers==4.36.0
+# accelerate==0.25.0
+
+# Development
+pytest==7.4.3
+black==23.12.1
+ruff==0.1.8
+
+# Optional: FastAPI (if separate backend needed)
+# fastapi==0.105.0
+# uvicorn==0.25.0

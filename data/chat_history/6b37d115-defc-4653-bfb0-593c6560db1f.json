@@ -1,0 +1,45 @@
+{
+  "id": "6b37d115-defc-4653-bfb0-593c6560db1f",
+  "title": "I want a petrol family car with manual transmissio",
+  "created_at": "2025-12-06T14:29:24.064118",
+  "messages": [
+    {
+      "role": "user",
+      "content": "I want a petrol family car with manual transmission"
+    },
+    {
+      "role": "assistant",
+      "content": "You want a Petrol car with manual transmission for your family; that's great! Could you share the price range in Pakistani Rupees to help narrow down options? Typically, we have models ranging from under 15 lac up to about 40 lac."
+    },
+    {
+      "role": "user",
+      "content": "my budget is between 40 and 45 lakhs"
+    },
+    {
+      "role": "assistant",
+      "content": "Perfect! I have your preferences. Ready to see recommendations? Just type **'show me cars'** or **'find recommendations'**!"
+    },
+    {
+      "role": "user",
+      "content": "show"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on your preferences, here are my top 3 recommendations:\n\n"
+    }
+  ],
+  "profile": {
+    "budget_min": 4000000,
+    "budget_max": 5000000,
+    "use_case": "family",
+    "fuel_preference": "Petrol",
+    "transmission": "Manual",
+    "seats": null,
+    "parking_constraint": null,
+    "mileage_priority": null,
+    "brand_pref": [],
+    "must_have": [],
+    "region": null
+  },
+  "message_count": 3
+}
